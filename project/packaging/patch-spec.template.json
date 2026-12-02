@@ -1,0 +1,41 @@
+{
+  "format": "koreanpatch-windows-v2/spec-v1",
+  "game_id": "aeterna-noctis-steam-<buildid>",
+  "patch_id": "aeterna-noctis-ko-<buildid>",
+  "requirements": [
+    "Aeterna Noctis.exe"
+  ],
+  "operations": [
+    {
+      "kind": "replace",
+      "path": "Aeterna Noctis_Data/sharedassets1.assets",
+      "payload": "sharedassets1.assets.kpd",
+      "delta_format": "KPDIF001",
+      "result_size": 1,
+      "after_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "kind": "replace",
+      "path": "Aeterna Noctis_Data/resources.assets",
+      "payload": "resources.assets.kpd",
+      "delta_format": "KPDIF001",
+      "result_size": 1,
+      "after_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "kind": "replace",
+      "path": "Aeterna Noctis_Data/resources.assets.resS",
+      "payload": "resources.assets.resS.kpd",
+      "delta_format": "KPDIF001",
+      "result_size": 1,
+      "after_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "runtime_preconditions": {
+    "os": "Windows 10/11 (PowerShell 5.1)",
+    "language_slot": "Japanese (replaced with Korean)"
+  },
+  "verification_scope": {
+    "note": "Replace placeholders with aeterna_package.py output for the target game build."
+  }
+}

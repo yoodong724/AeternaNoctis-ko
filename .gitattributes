@@ -1,0 +1,4 @@
+# 게임 프로젝트 작업 공간의 .gitattributes 양식. framework/CORE.ko.md 14절에 따라 프로젝트 루트에 둔다.
+# Git의 줄바꿈 변환을 꺼서 키트 사본과 원문·번역·canonical이 체크아웃 뒤에도 바이트 그대로 남게 한다.
+# Windows용 Git은 기본으로 줄바꿈을 바꾸므로(core.autocrlf=true) 이 파일이 없으면 SHA256SUMS·런타임 해시·canonical revision이 어긋난다.
+* -text

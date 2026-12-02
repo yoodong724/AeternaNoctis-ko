@@ -1,19 +1,25 @@
-/AeternaNoctis/
-/build/
-/dist/
-/.tools/
-/font/Library/
-/font/Logs/
-/font/Temp/
-/font/UserSettings/
-/font/Assets/Generated/
-/font/Assets/FontSource/
-/font/Assets/TextMesh Pro/
-__pycache__/
-*.py[cod]
-*.log
+# 게임 리소스, 패치 payload, 패키지, 외부 실행 파일 및 폰트
+*.pck
+*.pak
 *.assets
-*.resS
 *.bundle
+*.resS
+*.resource
+*.xp3
+*.kpd
+*.vcdiff
+*.zip
+*.7z
 *.exe
 *.dll
+*.so
+*.otf
+*.ttf
+
+# 작업 산출물 및 캐시
+/scratch/
+/dist/
+/work/
+/.venv/
+__pycache__/
+*.py[cod]
