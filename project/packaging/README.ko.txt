@@ -4,7 +4,7 @@ Aeterna Noctis 한국어 패치 (KoreanPatch / KPDIF001)
 
 [지원 대상]
 - 게임: Aeterna Noctis (Windows x64, Steam/PC)
-- 지원 빌드: Steam 빌드 ID 27024971 (게임 버전 3.11.0 / Unity 2022.3.62f3)
+- 지원 빌드: Steam 빌드 ID 27115020 (게임 버전 3.15.0 / Unity 2022.3.62f3)
 - 번역 범위: 본편 + Pit of the Damned + Boss Rush + Lucis Lure + Chaos Trials
 - 적용 방식: 일본어(Japanese) 언어 슬롯을 한국어로 대체
 
