@@ -21,6 +21,8 @@ PATCHED_RESOURCES = (
     ("Aeterna Noctis_Data/sharedassets1.assets", "sharedassets1.assets.kpd"),
     ("Aeterna Noctis_Data/resources.assets", "resources.assets.kpd"),
     ("Aeterna Noctis_Data/resources.assets.resS", "resources.assets.resS.kpd"),
+    ("Aeterna Noctis_Data/level1", "level1.kpd"),
+    ("Aeterna Noctis_Data/Managed/Assembly-CSharp.dll", "Assembly-CSharp.dll.kpd"),
 )
 
 
@@ -56,7 +58,7 @@ def build_aeterna_package(
 
         for rel_path, payload_name in PATCHED_RESOURCES:
             src_file = game_dir / Path(rel_path)
-            cand_file = candidate_data / Path(rel_path).name
+            cand_file = candidate_data / Path(rel_path).relative_to("Aeterna Noctis_Data")
             if not src_file.is_file():
                 raise FileNotFoundError(f"missing source game file: {src_file}")
             if not cand_file.is_file():
@@ -81,7 +83,7 @@ def build_aeterna_package(
             "operations": operations,
             "runtime_preconditions": {
                 "os": "Windows 10/11 (PowerShell 5.1)",
-                "language_slot": "Japanese (replaced with Korean)",
+                "language_slot": "Japanese slot localized as 한국어 (level1 + Assembly-CSharp + Rewired)",
             },
             "verification_scope": {
                 "note": verification_note,
